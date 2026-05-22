@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+  -webkit-app-region: drag;
+  background-image:url('assets/outer-frame-bg.png');
+  background-size:contain;
+  background-repeat:no-repeat;
+  background-position:center;
+}
+
+
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 1.0625rem;
+  height: 100vh;
+  width:100vw;
+  opacity: 0.8;
+}
+
+.title{
+  display: flex;
+  width: 170px;
+  justify-content: center;
+  padding: 0.25rem 0.625rem;
+  align-items: center;
+
+  border-radius: 6.25rem;
+  border: 1px solid #c079ff;
+  background: rgba(210, 164, 255, 0.40);
+
+  color: #fff;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: normal;
+}
+
+#day {
+  color: #fff;
+  text-align: center;
+  -webkit-text-stroke-width:1.5px;
+  -webkit-text-stroke-color:#b58cd9;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 7.5rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.25rem;
+  letter-spacing: 0.45rem;
+    margin-top: 25px;
+}
+
+#month {
+  color: #fff;
+  text-align: center;
+  -webkit-text-stroke-width:1.5px;
+  -webkit-text-stroke-color:#b58cd9;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.25rem;
+  letter-spacing: 0.3rem;
+  margin-top: 25px;
+}
+
+#calendar {
+  display: flex;
+  width:11.25rem;
+  height:10.0625rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+   background-image:url('assets/inner-frame-bg.png');
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+}
